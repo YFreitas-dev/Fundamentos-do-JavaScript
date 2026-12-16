@@ -1,0 +1,106 @@
+VARIAVEIS CONSTANTES E TIPOS DE DADOS
+
+console.log() = é o comando para mostrar no terminal -> print
+Const = uma constância, um valor que não será alterado depois
+Let = uma variável que você poderá alterar depois
+
+valores booleanos, true or false
+
+valor nulo = null
+valor indefinido = undefined
+
+quando criamos uma variável sem atribuir nenhum valor a ela inicialmente, a variável se torna UNDEFINED
+um valor null é definido pelo programador, já um valor undefined é definido pelo programa, computador.
+
+
+
+OPERADORES
+soma = +
+subtração = -
+multiplicação = *
+divisão = /
+
+OPERADOR MODULO = como se fosse divisão mas ele ira calcular o resto da divisão, principal é retornar o resto da divisão inteira entre dois números (dividendo e divisor). ⁠
+
+a++ = seria a variável aumentando um valor em uma unidade
+a-- = seria a variável diminuindo um valor em uma unidade
+
+
+
+OPERADORES DE COMPARAÇÂO
+
+
+< = menor que
+> = maior que 
+
+<= : menor ou igual que
+>= : maior ou igual que 
+
+== : dois sinais de iguais são sinais de comparação, ele ira comparar se o valor da esquerda é igual ao da direita, e se for, retornará true, se não ira retornar false
+
+!= : diferente de, comparando se os valores são diferentes
+
+
+OPERADORES LOGICOS
+
+&& = E, AND ---- Ambos os valores tem que ser true para dar o resultado true, utilizando o operador && (E, AND)
+
+OPERADOR && (e)	    RESULTADO
+TRUE	&&	TRUE	TRUE
+TRUE	&&	FALSE	FALSE
+FALSE	&&	FALSE	FALSE
+
+
+|| = OU, OR --- Apenas um valor tem que ser true, para obtermos o resultado true
+
+OPERADOR || (OU, OR)    RESULTADO
+TRUE	||	TRUE	    TRUE
+FALSE	||	TRUE	    TRUE
+FALSE	||	FALSE	    FALSE
+
+
+
+! = NAO, NOT --- ele opera em apenas um valor, a função dele é inverter o valor.
+! (NÃO, NOT)    RESULTADO
+!TRUE	        FALSE
+!FALSE	        TRUE
+
+
+
+ ------------------------------------------------------------------
+
+STRINGS
+
+
+A concatenação é o processo de juntar textos ou valores.
+No JavaScript, podemos utilizar o operador "+" para juntar duas variáveis.
+
+Exemplo:
+
+let firstName = "Yago";
+let lastName = "Freitas";
+
+console.log(firstName + " " + lastName);
+
+
+Outra maneira de fazermos concatenação de maneira menos verbosa (TEMPLATE DE STRING): 
+
+Utilizando acentos graves, é o sinal de cifrão junto com chaves. Desta maneira --> ${}
+
+Exemplo:
+console.log(`Meu nome é ${nome} ${sobreNome}`)
+
+
+Para alteramos a variavel para maiuscula utilizamos o nome da variavel mais .toUpperCase
+Para alteramos a variavel para minuscula utilizamos o nome da variavel mais .toLowerCase
+
+console.log(nome.toUpperCase() + " " + sobreNome.toUpperCase()); // Para alteramos a variavel para maiuscula
+console.log(nome.toLowerCase() + " " + sobreNome.toLowerCase()); // Para alteramos a variavel para minuscula
+
+
+
+
+
+
+
+
